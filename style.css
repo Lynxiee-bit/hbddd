@@ -1,0 +1,281 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(to bottom, #001554, #60c8fd); /* to bottom, #63c0ee, #001554); */
+  color: #ffffff;
+  padding: 20px;
+
+  min-height: 100vh;              /* 🔥 fills full screen */
+  background-repeat: no-repeat;   /* 🔥 prevents repeating */
+  background-attachment: fixed;   /* 🔥 removes layered effect */
+}
+
+/* NAVBAR */
+#navbar {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 15px;
+  margin-bottom: 30px;
+}
+
+#navbar a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 14px;
+  transition: 0.3s;
+
+  /* added button look */
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid #ffffff;
+  background: transparent;
+}
+
+#navbar a:hover {
+  color: #000000;
+  letter-spacing: 1px;
+
+  /* added hover button effect */
+  background: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* HEADINGS */
+h1 {
+  font-family: 'Playfair Display', serif;
+  text-align: center;
+  text-size-adjust: 25px;
+  margin-bottom: 10px;
+}
+
+h3 {
+  text-align: center;
+}
+
+#subtitle {
+  text-align: center;
+  color: #aaa;
+}
+
+#date {
+  text-align: center;
+  color: #aaa;
+  margin-bottom: 40px;
+  text-size-adjust: 15px;
+}
+
+
+.intro {
+  text-align: center;
+  padding: 2px;
+  width: 1100px;
+  margin: auto;
+  padding: 20px;
+  border-radius: 12px;
+  background: rgba(0, 0, 119, 0.213);
+   line-height: 1.8;
+}
+
+
+
+/* LETTER TITLE */
+#letter {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* PLAYER */
+.player {
+  text-align: center;
+  margin: 40px auto;
+}
+
+.cover {
+  width: 180px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.player h2 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.player p {
+  font-size: 13px;
+  color: #aaa;
+  margin-bottom: 10px;
+}
+
+/* LETTER CONTENT */
+.letter {
+  max-width: 700px;
+  margin: 30px auto;
+  line-height: 1.8;
+  font-size: 15px;
+  text-align: justify;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.lettercover {
+  width: 50px;
+  height: 50px;
+}
+#memories {
+    font-size: 23px;
+}
+/* MEMORIES SUBTEXT */
+.memosub {
+  text-align: center;
+  color: #00406e;
+  margin-bottom: 30px;
+}
+
+#music {
+    font-size: 10px;
+}
+#musicsub {
+    font-size: 8px;
+    color: #00406e;
+
+}
+
+/* MEMORY GROUP */
+.memory-group {
+  margin: 50px 0;
+}
+
+.memory-group h2 {
+  margin-bottom: 15px;
+  font-family: 'Playfair Display', serif;
+}
+
+/* GALLERY */
+.gallery {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* CARD */
+.card {
+  width: 180px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+  padding: 8px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+/* IMAGE */
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  transition: 0.4s;
+}
+
+/* HOVER EFFECT */
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card:hover img {
+  transform: scale(1.1);
+}
+
+/* DEFAULT SIZE (ALL IMAGES) */
+.card {
+  width: 180px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+/* IMAGE FIT FIX */
+.card img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.p-feb, .p-mar, .p-idk, .p-sep, .p-nov, .p-dec {
+  width: 160px;   /* smaller */
+  height: 500px;
+}
+.p-oct, .p-jan, .p-feb2, .p-jan2 {
+  width: 350px;   /* bigger */
+  height: 500px;
+}
+
+.p-c1, .p-c2, .p-c3, .p-c4, .p-c5, .p-c6, .p-c8, .p-c10, .p-c12 {
+  width: 300px;   /* bigger */
+  height: 250px;
+}
+
+.p-d1, .p-d3, .p-d6, .p-d7, .p-d10, .p-d11, .p-d12 {
+  width: 250px;   /* bigger */
+  height: 350px;
+}
+
+.p-d2, .p-d4, .p-d5, .p-d8, .p-d9 {
+  width: 400px;   /* bigger */
+  height: 350px;
+}
+
+.p-j1, .p-j4, .p-j5, .p-j6 {
+  width: 370px;   /* LANDSCAPE */
+  height: 300px;
+}
+
+/* RESPONSIVE FIX (MOBILE FRIENDLY) */
+@media (max-width: 768px) {
+
+  /* intro box */
+  .intro {
+    width: 100%;
+  }
+
+  /* cards become flexible instead of fixed size */
+  .card {
+    width: 45%;
+    height: auto;
+  }
+
+  /* override large custom image sizes */
+  .p-feb, .p-mar, .p-idk, .p-sep, .p-nov, .p-dec,
+  .p-oct, .p-jan, .p-feb2, .p-jan2,
+  .p-c1, .p-c2, .p-c3, .p-c4, .p-c5, .p-c6, .p-c8, .p-c10, .p-c12,
+  .p-d1, .p-d3, .p-d6, .p-d7, .p-d10, .p-d11, .p-d12,
+  .p-d2, .p-d4, .p-d5, .p-d8, .p-d9,
+  .p-j1, .p-j4, .p-j5, .p-j6 {
+    width: 100%;
+    height: auto;
+  }
+
+  /* navbar spacing adjustment */
+  #navbar {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  /* heading scaling */
+  h1 {
+    font-size: 22px;
+  }
+
+  .letter {
+    width: 100%;
+  }
+}
